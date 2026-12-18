@@ -1,0 +1,27 @@
+int main() {
+    // Entry point of the application
+    DrugDatabase db;
+    initialize_drug_database(&db);
+
+    // Example usage of the drug database
+    Drug drug = get_drug_by_name(&db, "Paracetamol");
+    if (drug.name != NULL) {
+        printf("Found drug: %s\n", drug.name);
+    } else {
+        printf("Drug not found\n");
+    }
+
+    // Example usage of the dosage calculator
+    float dose = calculate_dosage(&drug, 10.0, 12);
+    printf("Recommended dose: %.2f mg\n", dose);
+
+    // Example usage of the interaction validator
+    DrugInteraction interaction = validate_drug_interactions(&drug, &db);
+    printf("Interactions: %s\n", interaction);
+
+    // Example usage of the safety analyzer
+    SafetyAnalysis analysis = analyze_safety(&drug);
+    printf("Safety analysis: %s\n", analysis);
+
+    return 0;
+}

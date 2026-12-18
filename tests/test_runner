@@ -1,0 +1,23 @@
+int main() {
+    // Unit test runner for drug_database
+    printf("Running tests for drug_database...\n");
+    // Add test cases
+    // ...
+
+    // Unit test runner for dosage_calculator
+    printf("Running tests for dosage_calculator...\n");
+    // Add test cases
+    // ...
+
+    // Unit test runner for interaction_validator
+    printf("Running tests for interaction_validator...\n");
+    // Add test cases
+    // ...
+
+    // Unit test runner for safety_analyzer
+    printf("Running tests for safety_analyzer...\n");
+    // Add test cases
+    // ...
+
+    return 0;
+}
